@@ -1,56 +1,152 @@
-# Bogus Buggy
+<p align="center">
+  <a href="https://cyberdogpro.github.io/bogus-buggy-game/"><img src="images/banner.jpg" width="100%" alt="Bogus Buggy: sci-fi kart battles with friends. Five glowing karts lined up on a neon arena under a ringed planet."></a>
+</p>
 
-A sci-fi kart battle game to play with friends. Race around a floating arena, drive through the glowing crates, and wreck each other with weapons like the Railshot, the Black Hole and the Tesla Coil, or get out of trouble with tacticals like the Bubble Shield and the Phase Shift.
+<p align="center">
+  <a href="https://cyberdogpro.github.io/bogus-buggy-game/"><img src="images/button-play.png" height="58" alt="Play in your browser"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip"><img src="images/button-download.png" height="58" alt="Download for Windows"></a>
+</p>
 
-Free. Play it in a browser on a computer, or download it for Windows. This is an early version, so expect rough edges.
+<p align="center"><b>Free. Nothing to install. PC, phone or tablet, all in the same game.</b></p>
 
-## Play in your browser
+Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on a deck floating in space: drive through the glowing crates, wreck each other with what is inside, and after three minutes the most wrecks wins. One player hosts and sends a link. Everyone else is in the game a few seconds after opening it.
 
-**[Play Bogus Buggy now](https://cyberdogpro.github.io/bogus-buggy-game/)**
+<p align="center">
+  <img src="images/gameplay.gif" width="720" alt="A round starts, karts chase each other between the pillars, and a Railshot wrecks a rival in a ball of fire.">
+</p>
 
-Nothing to install. It loads about 32 MB the first time. You need a computer with a keyboard: there are no touch controls, so phones and tablets will not work.
+## Play in a minute
 
-- **Host:** press **H**. A join code appears in the top right. Press **C** to copy a link and send it to your friends. When everyone is in, press **Enter** to start the round.
-- **Join:** open the link the host sent you. Or open the game, press **J**, type the join code and press **Enter**.
-- **Your name and kart:** choose them on the title screen before you host or join. The browser remembers them for next time.
-- **If you host, keep the game's tab in view.** A browser all but stops a tab that is hidden or minimised, and that stops the game for everyone in it.
+1. Open **[the game](https://cyberdogpro.github.io/bogus-buggy-game/)** in a browser. It loads about 32 MB the first time. On a phone, hold it sideways.
+2. **To host:** choose **Host online**. A join code appears. **Copy link** (the **C** key) copies a link to send to your friends.
+3. **To join:** open the link the host sent you. Or choose **Join with a code** and type the code.
+4. When everyone is in, the host starts the round: **Enter** on a keyboard, **Start** on a controller, or the start button in the **MENU** on a touch screen.
 
-New in the browser version: computer-controlled bots (before a round the host presses **B** to add one, **V** to remove one and **G** to change how good the next one is), a bigger arena with upper decks, and five kart styles. Game controllers and up to four players on one screen (press **LB** and **RB** together on a controller to join in) are in too, but have hardly been tested yet.
+Good to know before you start:
+
+- **Your name and kart:** choose them on the title screen before you host or join. The browser remembers them.
+- **Nobody around?** The host can fill the arena with bots.
+- **If you host in a browser, keep the game's tab in view.** A browser all but stops a tab that is hidden or minimised, and that stops the game for everyone in it. For a long session, host from the Windows download.
+
+## What is in it
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/round-start.jpg" alt="Round 1 begins: five karts leave the starting grid together.">
+      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/railshot.jpg" alt="A Railshot wrecks a rival in a ball of orange fire, with the ringed planet behind.">
+      <b>Eleven items, two slots.</b> Every kart holds one weapon and one tactical, each with its own button. Crates all look the same, so you never know which you will get.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/bubble-shield.jpg" alt="A kart inside a glowing Bubble Shield while a red kart attacks from behind.">
+      <b>Tacticals change the fight.</b> Bounce shots back with a Bubble Shield, ghost through a pillar with a Phase Shift, or kill the power of everyone near you with an EMP Burst.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/orbit-blades.jpg" alt="A kart with four green Orbit Blades spinning round it.">
+      <b>Or just get in close.</b> Orbit Blades spin round your kart for five seconds and wreck any kart they reach. Careful: a Bubble Shield turns them back on you.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/arena.jpg" alt="The whole arena from above: a square neon deck in space with raised decks, bridges, ramps and pillars.">
+      <b>An arena on two levels.</b> Raised decks down both sides, bridges to a hub over the middle, ramps, pillars, walls and containers for cover. 18 crates, six of them up high.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/scoreboard.jpg" alt="The scoreboard after a round, with a player and nine bots at three levels.">
+      <b>Bots at three levels.</b> Easy, Normal and Hard bots take crates, fire, score and can win the round. When the arena is full, a bot makes room for a friend who joins.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/title-screen.jpg" alt="The title screen, with the Your kart card showing an orange Bruiser.">
+      <b>Your own kart.</b> Five body styles (Dart, Bruiser, Saucer, Needle, Buggy), twelve colours, and your name over your kart. Looks only: every kart drives the same.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/winner.gif" alt="The winner's moment: the camera circles the winning kart, which wears a crown and leaves a streak of gold while fireworks go off.">
+      <b>The winner's moment.</b> When a round ends every camera swings to the winner: fireworks, confetti, a fanfare, then a victory lap. The crown stays on for the next round, so everyone knows who to go after.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/split-screen.jpg" alt="Four players sharing one screen, each with their own view and display.">
+      <b>Up to four on one screen.</b> Plug in controllers and press <b>LB</b> and <b>RB</b> together to join in. Each player gets their own view, kart and colour.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/phone.png" alt="The game on a phone held sideways, with a thumb stick on the left and two round item buttons on the right.">
+      <b>Phones and tablets.</b> A thumb stick appears under your left thumb, two round buttons fire your items, and everything else is in the MENU. No app: it is the same link.
+    </td>
+  </tr>
+</table>
+
+## The items
+
+| Weapon | What it does |
+|---|---|
+| **Pulse Repeater** | Bursts of three bolts. The outer two weave in and out across the middle one. |
+| **Railshot** | One fast, straight shot that wrecks whatever it hits. You get a single one. |
+| **Nova Charge** | Hold the button to throw it further. It lands as a chain of five bursts along the throw. |
+| **Black Hole** | Drags every kart nearby into its core. That includes yours. |
+| **Drift Mine** | Dropped behind you. Once armed it creeps towards any kart that comes close, and it does not care whose it was. |
+| **Orbit Blades** | Four blades circle your kart for five seconds and wreck any kart they reach. |
+| **Tesla Coil** | Stands where you leave it and zaps every other kart in reach, in your colour. |
+
+| Tactical | What it does |
+|---|---|
+| **Thruster Dash** | A burst of speed that rams rivals aside. |
+| **Bubble Shield** | Shots and beams bounce off it. A hit on the middle goes straight back; a hit near the edge glances away. |
+| **EMP Burst** | Karts near you lose power and steering for a moment. |
+| **Phase Shift** | For a couple of seconds nothing can touch you and you drive through pillars, ramps and cover (not the outer walls). Come back inside one and you are wrecked. Come back inside another kart and you both are. |
+
+## Controls
+
+| | Keyboard | Controller | Touch screen |
+|---|---|---|---|
+| **Drive** | W A S D or the arrow keys | Left stick steers, right trigger goes, left trigger brakes and reverses | Thumb stick in the lower left: push to go and steer, pull down to brake and reverse |
+| **Weapon** | Space (hold to throw a Nova Charge further) | A | The large round button |
+| **Tactical** | Left Shift | B | The smaller round button |
+| **Scores** | Hold Tab | Hold View | MENU |
+| **Reset your kart** | R | X | In the MENU |
+| **Sound** | Minus and plus, M for the music | | In the MENU |
+| **Leave** | Esc twice | View and Start together, twice | In the MENU, tap twice |
+
+For the host:
+
+| | Keyboard | Controller | Touch screen |
+|---|---|---|---|
+| **Start the round** | Enter | Start | In the MENU |
+| **Bots** (not during a round) | B adds one, V removes one, G changes the level of the next one | D-pad up and down, click the right stick for the level | In the MENU |
+| **Copy the join link or code** | C | | In the MENU |
+
+On a shared screen, a controller joins by pressing **LB** and **RB** together and leaves by holding both for a second.
+
+## Playing together
+
+- **Browser, phone and Windows players can all be in the same game.** Everyone needs the current version: the browser always has it, and the download must be 0.2 or newer.
+- **Nobody has to change any router settings.** One player hosts, the others join with the link or the code.
+- **A round lasts three minutes.** Most wrecks wins; between equals, the one wrecked less often. The next round starts by itself after the scores.
+- **On the same Wi-Fi** the Windows game can also host with **L** and be joined with **A** by typing the address the host sees. No internet needed.
 
 ## Download for Windows
 
-**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (about 52 MB)
-
-**The download is an older version (0.1) for now, and it cannot share a game with the browser version.** Everyone in a game needs the same one, so to play with people in the browser, use the browser too.
+**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.2, about 52 MB)
 
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open the extracted folder and run **BogusBuggy.exe**.
 3. Windows may warn about an unknown app the first time. Click **More info**, then **Run anyway**.
 
-Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases).
+It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); 0.1 cannot share a game with anything newer.
 
-### Playing together with the download
+## It is an early version
 
-One player hosts and the others join. Nobody needs to change any router settings.
-
-- **Host:** press **H**. A join code appears in the top right. Press **C** to copy it and send it to your friends. When everyone is in, press **Enter** to start the round.
-- **Join:** press **J**, type the join code, press **Enter**.
-
-On the same Wi-Fi you can also host with **L** and join with **A** by typing the address the host sees.
-
-## Controls
-
-| Key | What it does |
-|---|---|
-| W A S D | Drive |
-| Space | Use your weapon |
-| Left Shift | Use your tactical |
-| Tab | Scores and the key list |
-| Minus / plus | Sound down / up |
-| M | Music on / off |
-| Esc (twice) | Leave the game |
-
-Each kart holds one weapon and one tactical. Crates all look the same and give one or the other at random. A round lasts 3 minutes and the most wrecks wins.
+- **Phones and tablets are brand new.** They have been tested with a browser set up as a phone, not yet on real ones. If it does not work on yours, tell us which phone and which browser.
+- **Controllers and the shared screen** have been tested by scripts, not yet by people holding real gamepads.
+- **After an update**, a browser may keep the old game for a few minutes. If you cannot join a friend, reload the page.
 
 ## Credits
 
