@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Bogus Buggy</title>
+    <!-- A game for friends who have the link: ask search engines to leave the page out of their results. -->
+    <meta name="robots" content="noindex">
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #05070d; }
+      #unity-canvas { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: block; outline: none; background: #05070d; }
+      #loading { position: fixed; left: 0; top: 0; width: 100%; height: 100%; display: flex; flex-direction: column;
+                 align-items: center; justify-content: center; color: #dfe9f5; font-family: "Segoe UI", Verdana, Arial, sans-serif; }
+      #loading-title { font-size: 9vh; font-weight: 700; letter-spacing: 0.04em; }
+      #loading-title span { color: #35e0ff; }
+      #loading-track { width: 36vh; height: 0.7vh; margin-top: 3vh; border-radius: 1vh; background: rgba(255, 255, 255, 0.12); }
+      #loading-bar { width: 0%; height: 100%; border-radius: 1vh; background: #35e0ff; }
+      #loading-note { margin-top: 2.2vh; font-size: 2.1vh; color: #8f9eb5; }
+    </style>
+  </head>
+  <body>
+    <canvas id="unity-canvas" tabindex="-1"></canvas>
+    <div id="loading">
+      <div id="loading-title">BOGUS <span>BUGGY</span></div>
+      <div id="loading-track"><div id="loading-bar"></div></div>
+      <div id="loading-note">Loading the game ...</div>
+    </div>
+    <script src="Build/Web.loader.js"></script>
+    <script>
+      // The part of the page's address after "?" becomes the game's command-line flags:
+      // "?joinCode=ABC123" is "-joinCode ABC123", and "?muteSound" is "-muteSound".
+      var flags = [];
+      new URLSearchParams(window.location.search).forEach(function (value, key) {
+        flags.push("-" + key);
+        if (value !== "") {
+          flags.push(value);
+        }
+      });
+
+      var canvas = document.querySelector("#unity-canvas");
+      var loading = document.querySelector("#loading");
+      var bar = document.querySelector("#loading-bar");
+      var note = document.querySelector("#loading-note");
+
+      var settings = {
+        arguments: flags,
+        dataUrl: "Build/Web.data.unityweb",
+        frameworkUrl: "Build/Web.framework.js.unityweb",
+        codeUrl: "Build/Web.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "BogusBuggy",
+        productName: "bogusbuggy",
+        productVersion: "1.0"
+      };
+
+      // The game uses F1 to F4 (the host's try-an-item keys). Without this the browser would open its
+      // help page or its search box instead.
+      window.addEventListener("keydown", function (pressed) {
+        if (/^F[1-4]$/.test(pressed.key)) {
+          pressed.preventDefault();
+        }
+      });
+
+      createUnityInstance(canvas, settings, function (progress) {
+        bar.style.width = Math.round(progress * 100) + "%";
+      }).then(function (game) {
+        loading.style.display = "none";
+        // So the keys work without clicking on the game first.
+        canvas.focus();
+        window.addEventListener("click", function () { canvas.focus(); });
+      }).catch(function (problem) {
+        note.textContent = "The game could not start: " + problem;
+        note.style.color = "#ffb347";
+      });
+    </script>
+  </body>
+</html>
