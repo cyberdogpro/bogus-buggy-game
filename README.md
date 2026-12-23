@@ -34,12 +34,12 @@ Good to know before you start:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/round-start.jpg" alt="Round 1 begins: karts leave the starting grid together, with the crater and the ringed planet ahead.">
-      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates.
+      <img src="images/leaderboard.jpg" alt="Mid-round: a blue saucer kart dashes towards the crater, firing, with the leaderboard in the top right corner showing it in third place.">
+      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates. A leaderboard in the corner shows who is ahead the whole way through.
     </td>
     <td width="50%" valign="top">
       <img src="images/railshot.jpg" alt="A Railshot wrecks a rival in a ball of orange fire, with the ringed planet behind.">
-      <b>Eleven items, two slots.</b> Every kart holds one weapon and one tactical, each with its own button. Crates all look the same, so you never know which you will get.
+      <b>Eleven items, two slots.</b> Every kart holds one weapon and one tactical, each with its own button. Crates all look the same. A crate gives you the kind you are missing; with both slots full you leave it for someone else.
     </td>
   </tr>
   <tr>
@@ -126,24 +126,27 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 ## Playing together
 
-- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, and the download must be 0.3. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
+- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, and the download must be 0.4. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
 - **Nobody has to change any router settings.** One player hosts, the others join with the link or the code.
+- **A hit is judged by what you saw.** The host's game looks back to where your target was on your own screen when you fired, so you aim at what you see instead of ahead of it, and a slow connection to the host costs you far less than it did. Hold **Tab** to see everyone's ping, and let the player with the best connection host.
 - **A round lasts three minutes.** Most wrecks wins; between equals, the one wrecked less often. The next round starts by itself after the scores.
 - **On the same Wi-Fi** the Windows game can also host with **L** and be joined with **A** by typing the address the host sees. No internet needed.
 
 ## Download for Windows
 
-**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.3, about 54 MB)
+**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.4, about 54 MB)
 
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open the extracted folder and run **BogusBuggy.exe**.
 3. Windows may warn about an unknown app the first time. Click **More info**, then **Run anyway**.
 
-It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); they cannot share a game with 0.3.
+It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); they cannot share a game with 0.4.
 
 ## It is an early version
 
-- **The arena is brand new.** It has been driven by test scripts and bots, not yet by people. Tell us what feels off: too big, too steep, too empty.
+- **The arena is new.** It has been driven by test scripts and bots, not yet by people. Tell us what feels off: too big, too steep, too empty.
+- **Fair hits on slow connections are new in 0.4.** They were measured with test copies of the game and a stand-in for a slow connection, not yet played between real homes. Tell us how it feels.
+- **Most pictures on this page are from 0.3**, before the leaderboard. In the game it is in the top right corner all through a round.
 - **Phones and tablets are brand new.** They have been tested with a browser set up as a phone, not yet on real ones. If it does not work on yours, tell us which phone and which browser.
 - **Controllers and the shared screen** have been tested by scripts, not yet by people holding real gamepads.
 - **After an update**, a browser may keep the old game for a few minutes. If a friend's game turns you away as too old, reload the page.
