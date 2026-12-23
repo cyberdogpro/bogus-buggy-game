@@ -13,7 +13,7 @@
 Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on a deck floating in space: drive through the glowing crates, wreck each other with what is inside, and after three minutes the most wrecks wins. One player hosts and sends a link. Everyone else is in the game a few seconds after opening it.
 
 <p align="center">
-  <img src="images/gameplay.gif" width="720" alt="A round starts, karts chase each other between the pillars, and a Railshot wrecks a rival in a ball of fire.">
+  <img src="images/gameplay.gif" width="720" alt="A fight along the rim of the crater: karts chase each other over the glowing contour lines and two of them go up in balls of orange fire.">
 </p>
 
 ## Play in a minute
@@ -34,7 +34,7 @@ Good to know before you start:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/round-start.jpg" alt="Round 1 begins: five karts leave the starting grid together.">
+      <img src="images/round-start.jpg" alt="Round 1 begins: karts leave the starting grid together, with the crater and the ringed planet ahead.">
       <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates.
     </td>
     <td width="50%" valign="top">
@@ -44,18 +44,18 @@ Good to know before you start:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/bubble-shield.jpg" alt="A kart inside a glowing Bubble Shield while a red kart attacks from behind.">
+      <img src="images/bubble-shield.jpg" alt="A blue saucer kart inside a glowing Bubble Shield, a buggy and a racer closing in, the crater and the hills behind.">
       <b>Tacticals change the fight.</b> Bounce shots back with a Bubble Shield, ghost through a pillar with a Phase Shift, or kill the power of everyone near you with an EMP Burst.
     </td>
     <td width="50%" valign="top">
-      <img src="images/orbit-blades.jpg" alt="A kart with four green Orbit Blades spinning round it.">
+      <img src="images/orbit-blades.jpg" alt="A kart with four green Orbit Blades spinning round it at the rim of the crater, the cross of bridges behind.">
       <b>Or just get in close.</b> Orbit Blades spin round your kart for five seconds and wreck any kart they reach. Careful: a Bubble Shield turns them back on you.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/arena.jpg" alt="The whole arena from above: a square neon deck in space with raised decks, bridges, ramps and pillars.">
-      <b>An arena on two levels.</b> Raised decks down both sides, bridges to a hub over the middle, ramps, pillars, walls and containers for cover. 18 crates, six of them up high.
+      <img src="images/arena.jpg" alt="The whole arena from above: a square neon deck in space, its crater, bridges, terraces, hills and hollows drawn in glowing contour lines.">
+      <b>An arena that is anything but flat.</b> 160 m across: a crater with a cross of bridges over it, terraces, a high shelf, hills, a basin and a trench, all drawn in glowing contour lines. Shots follow the slope you stand on. 27 crates.
     </td>
     <td width="50%" valign="top">
       <img src="images/scoreboard.jpg" alt="The scoreboard after a round, with a player and nine bots at three levels.">
@@ -64,11 +64,11 @@ Good to know before you start:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/title-screen.jpg" alt="The title screen, with the Your kart card showing an orange Bruiser.">
+      <img src="images/title-screen.jpg" alt="The title screen, with the Your kart card showing an orange Bruiser and the arena turning slowly behind.">
       <b>Your own kart.</b> Five body styles (Dart, Bruiser, Saucer, Needle, Buggy), twelve colours, and your name over your kart. Looks only: every kart drives the same.
     </td>
     <td width="50%" valign="top">
-      <img src="images/winner.gif" alt="The winner's moment: the camera circles the winning kart, which wears a crown and leaves a streak of gold while fireworks go off.">
+      <img src="images/winner.gif" alt="The winner's moment: the camera circles the winning kart among the hills. It wears a crown and leaves a streak of gold.">
       <b>The winner's moment.</b> When a round ends every camera swings to the winner: fireworks, confetti, a fanfare, then a victory lap. The crown stays on for the next round, so everyone knows who to go after.
     </td>
   </tr>
@@ -101,7 +101,7 @@ Good to know before you start:
 | **Thruster Dash** | A burst of speed that rams rivals aside. |
 | **Bubble Shield** | Shots and beams bounce off it. A hit on the middle goes straight back; a hit near the edge glances away. |
 | **EMP Burst** | Karts near you lose power and steering for a moment. |
-| **Phase Shift** | For a couple of seconds nothing can touch you and you drive through pillars, ramps and cover (not the outer walls). Come back inside one and you are wrecked. Come back inside another kart and you both are. |
+| **Phase Shift** | For a couple of seconds nothing can touch you and you drive through pillars, ramps, bridges and cover (not the ground or the outer walls). Come back inside one and you are wrecked. Come back inside another kart and you both are. |
 
 ## Controls
 
@@ -111,7 +111,6 @@ Good to know before you start:
 | **Weapon** | Space (hold to throw a Nova Charge further) | A | The large round button |
 | **Tactical** | Left Shift | B | The smaller round button |
 | **Scores** | Hold Tab | Hold View | MENU |
-| **Reset your kart** | R | X | In the MENU |
 | **Sound** | Minus and plus, M for the music | | In the MENU |
 | **Leave** | Esc twice | View and Start together, twice | In the MENU, tap twice |
 
@@ -127,26 +126,27 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 ## Playing together
 
-- **Browser, phone and Windows players can all be in the same game.** Everyone needs the current version: the browser always has it, and the download must be 0.2 or newer.
+- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, and the download must be 0.3. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
 - **Nobody has to change any router settings.** One player hosts, the others join with the link or the code.
 - **A round lasts three minutes.** Most wrecks wins; between equals, the one wrecked less often. The next round starts by itself after the scores.
 - **On the same Wi-Fi** the Windows game can also host with **L** and be joined with **A** by typing the address the host sees. No internet needed.
 
 ## Download for Windows
 
-**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.2, about 52 MB)
+**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.3, about 54 MB)
 
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open the extracted folder and run **BogusBuggy.exe**.
 3. Windows may warn about an unknown app the first time. Click **More info**, then **Run anyway**.
 
-It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); 0.1 cannot share a game with anything newer.
+It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); they cannot share a game with 0.3.
 
 ## It is an early version
 
+- **The arena is brand new.** It has been driven by test scripts and bots, not yet by people. Tell us what feels off: too big, too steep, too empty.
 - **Phones and tablets are brand new.** They have been tested with a browser set up as a phone, not yet on real ones. If it does not work on yours, tell us which phone and which browser.
 - **Controllers and the shared screen** have been tested by scripts, not yet by people holding real gamepads.
-- **After an update**, a browser may keep the old game for a few minutes. If you cannot join a friend, reload the page.
+- **After an update**, a browser may keep the old game for a few minutes. If a friend's game turns you away as too old, reload the page.
 
 ## Credits
 
