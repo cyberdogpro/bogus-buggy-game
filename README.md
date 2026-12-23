@@ -13,7 +13,7 @@
 Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on one of three arenas floating in space: drive through the glowing crates, wreck each other with what is inside, and after three minutes the most wrecks wins. One player hosts and sends a link. Everyone else is in the game a few seconds after opening it.
 
 <p align="center">
-  <img src="images/gameplay.gif" width="720" alt="A fight along the rim of the crater: karts chase each other over the glowing contour lines and two of them go up in balls of orange fire.">
+  <img src="images/gameplay.gif" width="720" alt="A round on the Summit: a blue saucer kart weaves between rivals, wrecks one with the Pulse Repeater and gets the First Blood award, takes a few bites from a swarm of Space Fleas and ghosts away with a Phase Shift.">
 </p>
 
 ## New in 0.5
@@ -203,7 +203,7 @@ It plays exactly like the browser version and can join the same games. Older ver
 - **Everything new in 0.5 has been tested by scripts and bots, not yet played by people:** the six new items, the two new arenas, drifting, the bounty, the garage and the awards. Tell us what is too strong, too weak or just odd.
 - **Taking progress to another device** was tested between two copies of the game on one PC, not yet between two real devices.
 - **The host rule and fair hits on slow connections** were measured with test copies of the game and a stand-in for a slow connection, not yet played between real homes. Tell us how it feels.
-- **The clip at the top and some pictures are from older versions.** They show Crater Deck before drivers sat in the karts.
+- **Some pictures on this page are from older versions.** They show Crater Deck before drivers sat in the karts.
 - **Phones and tablets** have been tested with a browser set up as a phone, not yet on real ones. If it does not work on yours, tell us which phone and which browser.
 - **Controllers and the shared screen** have been tested by scripts, not yet by people holding real gamepads.
 - **After an update**, a browser may keep the old game for a few minutes. If a friend's game turns you away as too old, reload the page.
