@@ -16,14 +16,13 @@ Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on on
   <img src="images/gameplay.gif" width="720" alt="A round on Crater Deck: a cyan saucer kart sweeps the long beam of a Bounce Laser across the basin at two rivals, the leaderboard and the bounty on the leader in view, and then the Low Gravity event begins.">
 </p>
 
-## New in 0.7
+## New in 0.8
 
-- **The Recall Orb takes the wreck.** While your orb stands you wear a halo. Wrecked, you are back on the orb at once, and the wreck scores nobody a point. To score off a kart with a halo, shoot its orb first.
-- **Bounce Laser:** the beam is three times as long.
-- **Light Wake:** the wall is four times as long. Turn back on yourself and you meet it.
-- **Space Fleas:** one swarm in a crate instead of two.
+- **A top-down camera that never turns.** Made for players a swinging view makes queasy. Press **T** (or **X** on a controller, or **View** in the MENU on a touch screen) and the camera hangs straight over your kart with north at the top of the screen. It never turns, tilts or circles; it only slides along with you. Each player picks their own camera, and the game remembers it.
+- **An aiming mark.** While you hold a Railshot, a Pulse Repeater, a Black Hole or a Bounce Laser, a small ring shows where the shot will end, with the distance beside it. It turns red when a kart is in the line of fire. It does not aim for you.
+- **0.8 and 0.7 can share a game.** Nothing else changed, so a friend who has not updated yet can still join.
 
-Still new if you last played 0.5: the Seeker Drone, Recall Orb, Mimic Crate and Paint Bucket, arena events once a round, a faster Tesla Coil that clears mines, thirty fleas to a swarm, and their own sounds for the newer items.
+Still new if you last played 0.6: the Recall Orb takes the wreck (a halo while it stands, back on the orb at once, no point for anybody), a Bounce Laser three times as long, a Light Wake four times as long, and one swarm of Space Fleas in a crate.
 
 ## Play in a minute
 
@@ -49,6 +48,16 @@ Good to know before you start:
     <td width="50%" valign="top">
       <img src="images/railshot.jpg" alt="A Railshot wrecks a rival in a ball of orange fire, with the ringed planet behind.">
       <b>Twenty-one items, two slots.</b> Every kart holds one weapon and one tactical, each with its own button, and what you hold shows on your kart. Crates all look the same. A crate gives you the kind you are missing; with both slots full it patches up an eighth of your hull instead.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/top-down.jpg" alt="A round seen from straight above: a blue kart in the middle of the screen on the glowing grid of the deck, a rival below it, and a row of dots running from the kart's nose to a small ring at the edge of the view.">
+      <b>A camera that stays still.</b> If a camera that swings behind the kart makes you queasy, press <b>T</b>. The top-down camera looks straight down with north always up, and never turns, tilts or circles. Drive under a bridge and the bridge is left out of your picture, so you still see the floor. Everyone chooses their own, also on a shared screen.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/aiming-mark.jpg" alt="Seen from behind a blue saucer kart: a small red ring with four corners sits on a grey kart straight ahead, with the number 11 beside it.">
+      <b>See where it will land.</b> A small ring marks where a Railshot, a burst, a Black Hole or a Bounce Laser will end, and how far off that is. On a slope it shows a shot that will dig in or sail over. With a kart in the line of fire it turns red and grows corners. The aiming is still yours.
     </td>
   </tr>
   <tr>
@@ -138,7 +147,7 @@ Good to know before you start:
     </td>
     <td width="50%" valign="top">
       <img src="images/winner.gif" alt="The winner's moment: the camera circles the winning kart among the hills. It wears a crown and leaves a streak of gold.">
-      <b>The winner's moment.</b> When a round ends every camera swings to the winner: fireworks, confetti, a fanfare, then a victory lap. The crown stays on for the next round, so everyone knows who to go after.
+      <b>The winner's moment.</b> When a round ends every camera swings to the winner: fireworks, confetti, a fanfare, then a victory lap. (With the top-down camera you see it from above, and nothing swings.) The crown stays on for the next round, so everyone knows who to go after.
     </td>
   </tr>
   <tr>
@@ -202,6 +211,7 @@ Once in every round, at a moment nobody knows, one of these runs for twenty seco
 | **Weapon** | Space (hold to throw a Nova Charge further) | A | The large round button |
 | **Tactical** | Left Shift | B | The smaller round button |
 | **Scores** | Hold Tab | Hold View | MENU |
+| **Camera** (chase or top-down) | T | X | View, in the MENU |
 | **Sound** | Minus and plus, M for the music | | In the MENU |
 | **Leave** | Esc twice | View and Start together, twice | In the MENU, tap twice |
 
@@ -222,7 +232,7 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 ## Playing together
 
-- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, and the download must be 0.7. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
+- **Browser, phone and Windows players can all be in the same game.** Everyone needs a version that fits: the browser always has the newest, and the download must be 0.8 or 0.7, which can share a game. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
 - **Nobody has to change any router settings.** One player hosts, the others join with the link or the code.
 - **A hit is judged by what you saw.** The host's game looks back to where your target was on your own screen when you fired, so you aim at what you see instead of ahead of it.
 - **The host gets no head start.** The host's own button presses, and the place the host's kart is judged at, are held back by the delay the other players have. The host does still see everyone a moment sooner, so hold **Tab** to see the pings and let the player with the best connection host.
@@ -233,17 +243,18 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 ## Download for Windows
 
-**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.7, about 57 MB)
+**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.8, about 57 MB)
 
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open the extracted folder and run **BogusBuggy.exe**.
 3. Windows may warn about an unknown app the first time. Click **More info**, then **Run anyway**.
 
-It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); they cannot share a game with 0.7.
+It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases). 0.7 can share a game with 0.8; anything older cannot.
 
 ## It is an early version
 
-- **What is new in 0.7 has been tested by scripts and bots only:** the Recall Orb's new rules and halo, the longer Bounce Laser and the longer Light Wake. Tell us what is too strong, too weak or just odd.
+- **What is new in 0.8 has been tested by scripts only:** the top-down camera and the aiming mark. Nobody who is sensitive to motion has tried the camera yet. Tell us whether it helps, and whether it is zoomed in too far or not far enough.
+- **What came in 0.7 has been tested by scripts and bots only:** the Recall Orb's new rules and halo, the longer Bounce Laser and the longer Light Wake. Tell us what is too strong, too weak or just odd.
 - **The newer sounds were made by a program that cannot hear.** If one grates, say which.
 - **Taking progress to another device** was tested between two copies of the game on one PC, not yet between two real devices.
 - **The host rule and fair hits on slow connections** were measured with test copies of the game and a stand-in for a slow connection, not yet played between real homes. Tell us how it feels.
