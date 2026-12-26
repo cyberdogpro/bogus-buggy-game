@@ -5,28 +5,33 @@
 <p align="center">
   <a href="https://cyberdogpro.github.io/bogus-buggy-game/"><img src="images/button-play.png" height="58" alt="Play in your browser"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip"><img src="images/button-download.png" height="58" alt="Download for Windows"></a>
+  <a href="#download-for-windows"><img src="images/button-download.png" height="58" alt="Download for Windows"></a>
 </p>
 
 <p align="center"><b>Free. Nothing to install. PC, phone or tablet, all in the same game.</b></p>
 
-Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on one of three arenas floating in space: drive through the glowing crates, wreck each other with what is inside, and after three minutes the most wrecks wins. One player hosts and sends a link. Everyone else is in the game a few seconds after opening it.
+Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on one of three arenas floating in space: drive through the glowing crates and wreck each other with what is inside. Every kart you wreck is a **Hack**, every time you are wrecked is a **Bogus**, and after three minutes the most Hacks wins. One player hosts and sends a link. Everyone else is in the game a few seconds after opening it.
 
 <p align="center">
-  <img src="images/gameplay.gif" width="720" alt="A round on Crater Deck: a cyan saucer kart sweeps the long beam of a Bounce Laser across the basin at two rivals, the leaderboard and the bounty on the leader in view, and then the Low Gravity event begins.">
+  <img src="images/gameplay.gif" width="720" alt="The last eight seconds of a round on Crater Deck: a blue saucer kart, jammed by an EMP, gets its power back and sweeps a Bounce Laser along the ground and off the cover while the bounty on the leader counts down. Big Nova bursts go off as the clock runs out, and the winner's banner comes up.">
 </p>
 
-## New in 0.8
+## New in 0.9
 
-- **A top-down camera that never turns.** Made for players a swinging view makes queasy. Press **T** (or **X** on a controller, or **View** in the MENU on a touch screen) and the camera hangs straight over your kart with north at the top of the screen. It never turns, tilts or circles; it only slides along with you. Each player picks their own camera, and the game remembers it.
-- **An aiming mark.** While you hold a Railshot, a Pulse Repeater, a Black Hole or a Bounce Laser, a small ring shows where the shot will end, with the distance beside it. It turns red when a kart is in the line of fire. It does not aim for you.
-- **0.8 and 0.7 can share a game.** Nothing else changed, so a friend who has not updated yet can still join.
-
-Still new if you last played 0.6: the Recall Orb takes the wreck (a halo while it stands, back on the orb at once, no point for anybody), a Bounce Laser three times as long, a Light Wake four times as long, and one swarm of Space Fleas in a crate.
+- **A launcher for Windows.** One small program that installs the game, updates it when a new version is out, starts it and shows what changed. No more unzipping after every update. See [Download for Windows](#download-for-windows).
+- **New music.** One track for the menu and three for the rounds, taken in turn. Music by Joel Steudler.
+- **Hacks and Bogus.** The two scores have names now: a Hack for every kart you wreck, a Bogus for every time you are wrecked.
+- **A wreck of your own doing costs you a Hack.** Your own mine, your own wall of light, your own black hole, burning out on the Overcharge, or coming back from a Phase Shift inside a pillar. A score can go below zero.
+- **The bounty lasts twenty seconds.** It goes on the leader when they score, with a countdown, and starts afresh each time they score again.
+- **The top-down camera turns with your kart.** Your kart's nose always points up the screen, so left is always left.
+- **Bots during a round.** The host can add and remove bots at any time, not only between rounds.
+- **Items.** The Overcharge is a ball that also reaches karts above and below you. Nova bursts are twice the size and a Tesla Coil reaches twice as far. The Bounce Laser follows the ground over hills and into hollows, bites the moment it touches and burns three times as fast. The Light Wake is half as long. The Thruster Dash works in the air. Two karts with Orbit Blades out wreck each other. A kart jammed by an EMP can use nothing. Multiply makes one to four copies. A Drift Mine is armed the moment it lands.
+- **Fixed:** the host could be wrecked by their own Light Wake the moment it went on, whenever someone else was in the game.
+- **0.9 cannot share a game with 0.8 or older.** An older copy is told so when it tries to join.
 
 ## Play in a minute
 
-1. Open **[the game](https://cyberdogpro.github.io/bogus-buggy-game/)** in a browser. It loads about 34 MB the first time. On a phone, hold it sideways.
+1. Open **[the game](https://cyberdogpro.github.io/bogus-buggy-game/)** in a browser. It loads about 39 MB the first time. On a phone, hold it sideways.
 2. **To host:** choose **Host online**. A join code appears. **Copy link** (the **C** key) copies a link to send to your friends.
 3. **To join:** open the link the host sent you. Or choose **Join with a code** and type the code.
 4. When everyone is in, the host starts the round: **Enter** on a keyboard, **Start** on a controller, or the start button in the **MENU** on a touch screen.
@@ -34,16 +39,16 @@ Still new if you last played 0.6: the Recall Orb takes the wreck (a halo while i
 Good to know before you start:
 
 - **Your name and kart:** choose them on the title screen before you host or join. The browser remembers them.
-- **Nobody around?** The host can fill the arena with bots.
-- **If you host in a browser, keep the game's tab in view.** A browser all but stops a tab that is hidden or minimised, and that stops the game for everyone in it. For a long session, host from the Windows download.
+- **Nobody around?** The host can fill the arena with bots, before a round or in the middle of one.
+- **If you host in a browser, keep the game's tab in view.** A browser all but stops a tab that is hidden or minimised, and that stops the game for everyone in it. For a long session, host from the Windows version.
 
 ## What is in it
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/leaderboard.jpg" alt="Mid-round: a blue saucer kart dashes towards the crater, firing, with the leaderboard in the top right corner showing it in third place.">
-      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates. A leaderboard in the corner shows who is ahead the whole way through, and once the leader has three wrecks there is a bounty on them: wrecking the leader counts double.
+      <img src="images/leaderboard.jpg" alt="Mid-round: a blue saucer kart beside a glowing pillar. Its card in the corner says 5 Hacks and 0 Bogus, the news lists three karts it hacked with a Black Hole, a chip under the clock says Bounty on you, hacking you counts 2, 19 seconds, and the leaderboard on the right has it in first place.">
+      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates. A leaderboard in the corner shows who is ahead the whole way through. When the leader scores with three Hacks or more, a bounty goes on them for twenty seconds: wrecking them counts double.
     </td>
     <td width="50%" valign="top">
       <img src="images/railshot.jpg" alt="A Railshot wrecks a rival in a ball of orange fire, with the ringed planet behind.">
@@ -52,8 +57,8 @@ Good to know before you start:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="images/top-down.jpg" alt="A round seen from straight above: a blue kart in the middle of the screen on the glowing grid of the deck, a rival below it, and a row of dots running from the kart's nose to a small ring at the edge of the view.">
-      <b>A camera that stays still.</b> If a camera that swings behind the kart makes you queasy, press <b>T</b>. The top-down camera looks straight down with north always up, and never turns, tilts or circles. Drive under a bridge and the bridge is left out of your picture, so you still see the floor. Everyone chooses their own, also on a shared screen.
+      <img src="images/top-down.jpg" alt="A round seen from straight above: a blue kart in the middle of the screen with its nose pointing up, the glowing grid of the deck at a slant under it, the rim of the crater on the right, and rivals with their names beside them.">
+      <b>A view from above.</b> Press <b>T</b> and the camera looks straight down on your kart from high up. Since 0.9 it turns with you: your kart's nose always points up the screen, so left is always left. It never tilts or swoops. Drive under a bridge and the bridge is left out of your picture, so you still see the floor. Everyone chooses their own camera, also on a shared screen.
     </td>
     <td width="50%" valign="top">
       <img src="images/aiming-mark.jpg" alt="Seen from behind a blue saucer kart: a small red ring with four corners sits on a grey kart straight ahead, with the number 11 beside it.">
@@ -67,7 +72,7 @@ Good to know before you start:
     </td>
     <td width="50%" valign="top">
       <img src="images/bubble-shield.jpg" alt="A blue saucer kart inside a glowing Bubble Shield, a buggy and a racer closing in, the crater and the hills behind.">
-      <b>Tacticals change the fight.</b> Bounce shots back with a Bubble Shield, ghost through a pillar with a Phase Shift, jump a wall with a Grav Hop, or send two copies of yourself off as decoys with Multiply.
+      <b>Tacticals change the fight.</b> Bounce shots back with a Bubble Shield, ghost through a pillar with a Phase Shift, jump a wall with a Grav Hop, or send up to four copies of yourself off as decoys with Multiply.
     </td>
   </tr>
   <tr>
@@ -77,13 +82,13 @@ Good to know before you start:
     </td>
     <td width="50%" valign="top">
       <img src="images/arena-event.jpg" alt="Mid-round, the words Low Gravity come up across the screen, with a countdown under the round clock.">
-      <b>Arena events.</b> Once a round, without warning, the rules bend for twenty seconds. Low Gravity turns every bump into a jump, Crate Rush brings every crate back at once, and in Double Wrecks every wreck counts for two.
+      <b>Arena events.</b> Once a round, without warning, the rules bend for twenty seconds. Low Gravity turns every bump into a jump, Crate Rush brings every crate back at once, and in Double Hacks every Hack counts for two.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="images/paint-bucket.jpg" alt="A grey kart stands in a puddle of cyan paint and has turned cyan itself. The cyan kart that poured the puddle looks on.">
-      <b>Paint the town.</b> The Paint Bucket pours a puddle of your colour. A kart that drives through it wears your colour, and its next wreck counts for you instead of for them. Even if the kart it wrecks is yours.
+      <b>Paint the town.</b> The Paint Bucket pours a puddle of your colour. A kart that drives through it wears your colour, and the next kart it wrecks is your Hack instead of theirs. Even if the kart it wrecks is yours.
     </td>
     <td width="50%" valign="top">
       <img src="images/mimic-crate.jpg" alt="A crate floats over the deck behind a cyan kart, with a ring and a small mark that only the player who left it can see.">
@@ -97,7 +102,7 @@ Good to know before you start:
     </td>
     <td width="50%" valign="top">
       <img src="images/tesla-coil.jpg" alt="Lightning in the kart's own colour leaps from the Tesla Coil on a cyan kart to a grey kart and to two mines, which pop.">
-      <b>The Tesla Coil cleans house.</b> It rides on your kart and zaps every rival in reach five times a second. Since 0.6 it also goes for what they left lying about: mines, fake crates, orbs and drones.
+      <b>The Tesla Coil cleans house.</b> It rides on your kart and zaps every rival in reach five times a second, and it goes for what they left lying about as well: mines, fake crates, orbs and drones. Since 0.9 it reaches twice as far.
     </td>
   </tr>
   <tr>
@@ -113,7 +118,7 @@ Good to know before you start:
   <tr>
     <td width="50%" valign="top">
       <img src="images/awards.jpg" alt="The scoreboard after a round, with three award cards beside it: Champion, Untouchable and Participation Trophy.">
-      <b>Levels, coins and awards.</b> Wrecks, crates, finished rounds and wins earn experience and coins. Twelve awards mark what you did well. Nine more mark what you would rather forget, such as wrecking yourself with your own mine.
+      <b>Levels, coins and awards.</b> Hacks, crates, finished rounds and wins earn experience and coins. Twelve awards mark what you did well. Nine more mark what you would rather forget, such as wrecking yourself with your own mine.
     </td>
     <td width="50%" valign="top">
       <img src="images/account.jpg" alt="The Account page: a guest whose progress is saved on this device, with the choices Show a code, Enter a code and Back up now.">
@@ -136,14 +141,14 @@ Good to know before you start:
       <b>The Rift.</b> A canyon across the middle of the deck, two bridges over it with a crate on each, and a way down into it from every side.
     </td>
     <td width="50%" valign="top">
-      <img src="images/scoreboard.jpg" alt="The scoreboard after a round, with a player and nine bots at three levels.">
-      <b>Bots at three levels.</b> Easy, Normal and Hard bots take crates, use every item, score and can win the round. When the arena is full, a bot makes room for a friend who joins.
+      <img src="images/scoreboard.jpg" alt="The scoreboard after a round, with columns for Hacks, Bogus and ping: a player on 6 Hacks ahead of five bots at three levels.">
+      <b>Bots at three levels.</b> Easy, Normal and Hard bots take crates, use every item, score and can win the round. The host adds and removes them at any time, also in the middle of a round. When the arena is full, a bot makes room for a friend who joins.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="images/orbit-blades.jpg" alt="A kart with four green Orbit Blades spinning round it at the rim of the crater, the cross of bridges behind.">
-      <b>Or just get in close.</b> Orbit Blades spin round your kart for five seconds and wreck any kart they reach. Careful: a Bubble Shield turns them back on you.
+      <b>Or just get in close.</b> Orbit Blades spin round your kart for five seconds and wreck any kart they reach. Careful: a Bubble Shield turns them back on you, and two karts with their blades out wreck each other.
     </td>
     <td width="50%" valign="top">
       <img src="images/winner.gif" alt="The winner's moment: the camera circles the winning kart among the hills. It wears a crown and leaves a streak of gold.">
@@ -168,28 +173,28 @@ Good to know before you start:
 |---|---|
 | **Pulse Repeater** | Bursts of three bolts. The outer two weave in and out across the middle one. Nine bolts wreck a kart. |
 | **Railshot** | One fast, straight shot that wrecks whatever it hits. You get a single one. |
-| **Nova Charge** | Hold the button to throw it further. It lands as five bursts in a diamond. |
+| **Nova Charge** | Hold the button to throw it further. It lands as five big bursts in a wide diamond; discs on the ground show you where. |
 | **Black Hole** | Drags every kart nearby into its core. That includes yours. |
-| **Drift Mine** | Dropped behind you. Once armed it creeps towards any other kart that comes close; pulsing rings show how far it feels. It can be shot before it gets there, and it still goes off under the kart that dropped it. |
-| **Orbit Blades** | Four blades circle your kart for five seconds and wreck any kart they reach. Walls stop them. |
-| **Tesla Coil** | Rides on your kart for six seconds and zaps every other kart in reach five times a second, in your colour. It also destroys other players' mines, fake crates, orbs and drones in reach. Walls and cover block it. |
-| **Light Wake** | For seven seconds a thick wall of light stands where you have just driven, up to 64 units of it. Touching it wrecks any kart, yours included. Then it breaks off and slides on by itself for eight more, bouncing off the walls. |
-| **Bounce Laser** | A long beam from the nose of your kart for four seconds. It mirrors off walls and cover, round a dozen corners if it has to, and burns the hull of any kart it rests on. |
-| **Overcharge** | One blast all round your kart. It wrecks anything within about a kart length, throws back karts further out, and costs you a third of your own hull. The one weapon a crate will swap for another. |
+| **Drift Mine** | Dropped behind you and armed the moment it lands. It creeps towards any other kart that comes close; pulsing rings show how far it feels. It can be shot before it gets there. Once you have driven clear of it, it goes off under you as well. |
+| **Orbit Blades** | Four blades circle your kart for five seconds and wreck any kart they reach. Walls stop them. Two karts with their blades out wreck each other. |
+| **Tesla Coil** | Rides on your kart for six seconds and zaps every other kart within ten units five times a second, in your colour. It also destroys other players' mines, fake crates, orbs and drones in reach. Walls and cover block it. |
+| **Light Wake** | For seven seconds a thick wall of light stands where you have just driven, up to 32 units of it. Touching it wrecks any kart, yours included. Then it breaks off and slides on by itself for eight more, bouncing off the walls. |
+| **Bounce Laser** | A long beam from the nose of your kart for four seconds. It follows the ground up hills and down into hollows, mirrors off walls and cover, round a dozen corners if it has to, bites the moment it touches a kart and burns through a whole hull in about a second. |
+| **Overcharge** | One blast, a ball all round your kart. It wrecks anything within about a kart length, above and below you too, throws back karts further out, and costs you a third of your own hull. The one weapon a crate will swap for another. |
 | **Space Fleas** | Thirty hopping cyber-bugs fan out ahead of you and bounce off the walls for seven seconds. Each one takes an eighth of a hull off the first kart it reaches. One swarm in a crate. |
 | **Seeker Drone** | A small drone that hunts the nearest rival by itself for six seconds and takes half a hull. It is a little slower than a kart and turns less sharply, bursts on cover, and can be shot down. A Bubble Shield sends it back at you. Two in a crate. |
 
 | Tactical | What it does |
 |---|---|
-| **Thruster Dash** | A burst of speed that rams rivals aside. |
+| **Thruster Dash** | A burst of speed that rams rivals aside. It works in the air too. |
 | **Bubble Shield** | Shots and beams bounce off it. A hit on the middle goes straight back; a hit near the edge glances away. It cannot be raised while an EMP has you. |
-| **EMP Burst** | Karts near you lose power and steering for a moment. |
+| **EMP Burst** | Karts near you lose power and steering for a moment, and can use neither weapon nor tactical until it wears off. |
 | **Phase Shift** | For a couple of seconds nothing can touch you and you drive through pillars, ramps, bridges and cover (not the ground or the outer walls). Come back inside one and you are wrecked. Come back inside another kart and you both are. |
-| **Multiply** | Two copies of your kart drive off to either side. A copy that is hit blows up in the face of whoever is near. After six seconds they fade. |
+| **Multiply** | One to four copies of your kart appear round you and drive off, a different number each time. A copy that is hit blows up in the face of whoever is near. After six seconds they fade. |
 | **Grav Hop** | A jump that carries you about ten units: over mines, walls of light and cover. It works in mid-air too. |
 | **Recall Orb** | Drops an orb of your colour behind you, and puts a halo over your kart for as long as it stands. Wrecked, you are back on the orb at once and the wreck scores nobody a point. Other players can shoot the orb to pieces; your own shots go through it. |
 | **Mimic Crate** | Leaves a fake crate behind you. The first other kart that takes it is jammed for three seconds and loses a third of its hull. A Tesla Coil or an Overcharge shows a fake up for what it is. Two in a crate. |
-| **Paint Bucket** | Pours a puddle of your colour that lies for ten seconds. A kart that drives through it wears your colour until it is wrecked or wrecks someone, and that wreck counts for you. Two in a crate. |
+| **Paint Bucket** | Pours a puddle of your colour that lies for ten seconds. A kart that drives through it wears your colour until it is wrecked or wrecks someone, and that wreck is your Hack. Two in a crate. |
 
 The first few times you pick up an item, a card at the left edge of the screen says what it does.
 
@@ -201,7 +206,7 @@ Once in every round, at a moment nobody knows, one of these runs for twenty seco
 |---|---|
 | **Low Gravity** | Karts weigh less than half. Every bump and ramp is a long jump. |
 | **Crate Rush** | Every crate is back at once, and a crate that is taken returns in a moment. |
-| **Double Wrecks** | Every wreck counts for two. |
+| **Double Hacks** | Every Hack counts for two. |
 
 ## Controls
 
@@ -211,7 +216,7 @@ Once in every round, at a moment nobody knows, one of these runs for twenty seco
 | **Weapon** | Space (hold to throw a Nova Charge further) | A | The large round button |
 | **Tactical** | Left Shift | B | The smaller round button |
 | **Scores** | Hold Tab | Hold View | MENU |
-| **Camera** (chase or top-down) | T | X | View, in the MENU |
+| **Camera** (behind the kart, or from above) | T | X | View, in the MENU |
 | **Sound** | Minus and plus, M for the music | | In the MENU |
 | **Leave** | Esc twice | View and Start together, twice | In the MENU, tap twice |
 
@@ -223,7 +228,7 @@ For the host:
 |---|---|---|---|
 | **Start the round** | Enter | Start | In the MENU |
 | **Change the arena** (not during a round) | N | Click the left stick | In the MENU |
-| **Bots** (not during a round) | B adds one, V removes one, G changes the level of the next one | D-pad up and down, click the right stick for the level | In the MENU |
+| **Bots** (at any time) | B adds one, V removes one, G changes the level of the next one | D-pad up and down, click the right stick for the level | In the MENU |
 | **Copy the join link or code** | C | | In the MENU |
 
 On the title screen, **G** (or **RB** on a controller) opens the garage. **Tab** (or **Y**) steps through Garage, Awards and Account; on a touch screen, tap the tabs.
@@ -232,37 +237,51 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 ## Playing together
 
-- **Browser, phone and Windows players can all be in the same game.** Everyone needs a version that fits: the browser always has the newest, and the download must be 0.8 or 0.7, which can share a game. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
+- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, the launcher keeps the Windows version up to date, and a zip you unpacked yourself must be 0.9. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
 - **Nobody has to change any router settings.** One player hosts, the others join with the link or the code.
 - **A hit is judged by what you saw.** The host's game looks back to where your target was on your own screen when you fired, so you aim at what you see instead of ahead of it.
 - **The host gets no head start.** The host's own button presses, and the place the host's kart is judged at, are held back by the delay the other players have. The host does still see everyone a moment sooner, so hold **Tab** to see the pings and let the player with the best connection host.
-- **A round lasts three minutes.** Most wrecks wins; between equals, the one wrecked less often. The next round starts by itself after the scores.
+- **A round lasts three minutes.** Most Hacks wins; between equals, the one with fewer Bogus. A wreck of your own doing takes a Hack away. The next round starts by itself after the scores.
 - **Levels, coins and awards** are earned in rounds, not in warm-up. They buy looks and nothing else.
 - **Taking your progress to another device:** on the new device open the garage, go to **Account** and choose **Show a code**. On the device you already play on, go to **Account**, choose **Enter a code** and type it. A code works for two minutes. From then on both devices share one set of progress.
 - **On the same Wi-Fi** the Windows game can also host with **L** and be joined with **A** by typing the address the host sees. No internet needed.
 
 ## Download for Windows
 
-**[Download the latest version](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.8, about 57 MB)
+<p align="center">
+  <img src="images/launcher.jpg" width="720" alt="The Bogus Buggy launcher: the game's banner, a large Play button, a Play in browser button, the version it has installed, the two links to send to friends, and the start of the change notes.">
+</p>
+
+**The easy way: [download the launcher](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggyLauncher.exe)** (half a megabyte)
+
+1. Run **BogusBuggyLauncher.exe**. Your browser and Windows may both warn about a program they do not know. In the browser, choose to keep the file; in the Windows box, click **More info**, then **Run anyway**. That is once: the game it installs raises no such question.
+2. Press **Install**. It fetches the game (about 63 MB) and puts it in its own folder, about 180 MB.
+3. Press **Play**. From then on the launcher updates the game by itself whenever a new version is out, and shows what changed.
+
+The launcher can put itself on your desktop and in the Start menu. It reads the game's versions from this page and sends nothing about you or your PC. Your name, kart and progress are kept apart from the game's files, so an update or a reinstall leaves them alone.
+
+**The plain way: [download the zip](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.9, about 63 MB)
 
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open the extracted folder and run **BogusBuggy.exe**.
 3. Windows may warn about an unknown app the first time. Click **More info**, then **Run anyway**.
 
-It plays exactly like the browser version and can join the same games. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases). 0.7 can share a game with 0.8; anything older cannot.
+Either way it plays exactly like the browser version and can join the same games. With the zip, you fetch each new version yourself. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); none of them can share a game with 0.9.
 
 ## It is an early version
 
-- **What is new in 0.8 has been tested by scripts only:** the top-down camera and the aiming mark. Nobody who is sensitive to motion has tried the camera yet. Tell us whether it helps, and whether it is zoomed in too far or not far enough.
-- **What came in 0.7 has been tested by scripts and bots only:** the Recall Orb's new rules and halo, the longer Bounce Laser and the longer Light Wake. Tell us what is too strong, too weak or just odd.
-- **The newer sounds were made by a program that cannot hear.** If one grates, say which.
+- **What is new in 0.9 has been tested by scripts and bots only.** Nobody has played it by hand yet. Tell us what is too strong, too weak or just odd: the bigger Nova, the wider Tesla Coil, the faster Bounce Laser and the mine that is armed at once all arrived together.
+- **Nobody has listened to the new music yet.** The tracks were chosen by their names, their tempo and how loud they are. If one does not fit, or drowns the rest, say which.
+- **The launcher has been tested by scripts,** which installed, updated, started and removed the game with it. Nobody has clicked through its window yet.
+- **The top-down camera turns with your kart since 0.9.** In 0.8 it kept still, with north at the top. If the still one suited you better, tell us.
+- **The newer sound effects were made by a program that cannot hear.** If one grates, say which.
 - **Taking progress to another device** was tested between two copies of the game on one PC, not yet between two real devices.
 - **The host rule and fair hits on slow connections** were measured with test copies of the game and a stand-in for a slow connection, not yet played between real homes. Tell us how it feels.
-- **Some pictures on this page are from older versions.** A few show Crater Deck before drivers sat in the karts. The clip at the top is from 0.7.
+- **Some pictures on this page are from older versions.** A few show Crater Deck before drivers sat in the karts, and most still call the scores wrecks. The clip at the top is from 0.9.
 - **Phones and tablets** have been tested with a browser set up as a phone, not yet on real ones. If it does not work on yours, tell us which phone and which browser.
 - **Controllers and the shared screen** have been tested by scripts, not yet by people holding real gamepads.
 - **After an update**, a browser may keep the old game for a few minutes. If a friend's game turns you away as too old, reload the page.
 
 ## Credits
 
-Some sound effects are from "Sci-Fi Sounds" by Kenney (kenney.nl), which is in the public domain (CC0). Made with Unity.
+Music by Joel Steudler, used under licence. Some sound effects are from "Sci-Fi Sounds" by Kenney (kenney.nl), which is in the public domain (CC0). Made with Unity.
