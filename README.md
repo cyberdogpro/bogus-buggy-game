@@ -16,18 +16,14 @@ Bogus Buggy is a kart battle game for you and your friends. Up to 12 karts on on
   <img src="images/gameplay.gif" width="720" alt="The last eight seconds of a round on Crater Deck: a blue saucer kart, jammed by an EMP, gets its power back and sweeps a Bounce Laser along the ground and off the cover while the bounty on the leader counts down. Big Nova bursts go off as the clock runs out, and the winner's banner comes up.">
 </p>
 
-## New in 0.9
+## New in 0.10
 
-- **A launcher for Windows.** One small program that installs the game, updates it when a new version is out, starts it and shows what changed. No more unzipping after every update. See [Download for Windows](#download-for-windows).
-- **New music.** One track for the menu and three for the rounds, taken in turn. Music by Joel Steudler.
-- **Hacks and Bogus.** The two scores have names now: a Hack for every kart you wreck, a Bogus for every time you are wrecked.
-- **A wreck of your own doing costs you a Hack.** Your own mine, your own wall of light, your own black hole, burning out on the Overcharge, or coming back from a Phase Shift inside a pillar. A score can go below zero.
-- **The bounty lasts twenty seconds.** It goes on the leader when they score, with a countdown, and starts afresh each time they score again.
-- **The top-down camera turns with your kart.** Your kart's nose always points up the screen, so left is always left.
-- **Bots during a round.** The host can add and remove bots at any time, not only between rounds.
-- **Items.** The Overcharge is a ball that also reaches karts above and below you. Nova bursts are twice the size and a Tesla Coil reaches twice as far. The Bounce Laser follows the ground over hills and into hollows, bites the moment it touches and burns three times as fast. The Light Wake is half as long. The Thruster Dash works in the air. Two karts with Orbit Blades out wreck each other. A kart jammed by an EMP can use nothing. Multiply makes one to four copies. A Drift Mine is armed the moment it lands.
-- **Fixed:** the host could be wrecked by their own Light Wake the moment it went on, whenever someone else was in the game.
-- **0.9 cannot share a game with 0.8 or older.** An older copy is told so when it tries to join.
+- **Hold the Core, a second way to play.** One gold core lies in the arena. Drive over it to carry it, and you score a point every two seconds. Get hacked and you drop it where you were. The most core points win the round. The host picks it in the match settings.
+- **Match settings for the host.** Press **O** (on a touch screen: Settings, in the MENU). Choose the mode, a round of 1, 2, 3 or 5 minutes, arena events on or off, and which items the crates give. Tired of one item? Switch it off. Your settings are kept for the next game you host.
+- **You can see your hits.** Four small ticks flash round a kart when your attack lands, with a soft tick of sound; red when it hacks them. When someone hits you, a red chevron shows which side it came from.
+- **Round stats.** The scoreboard shows each player's best item of the round, and after a round the three items that made the most Hacks.
+- **Three new awards.** Hurdler: jump clean over a wall of light. Return to Sender: hack a kart with what it sent at your Bubble Shield. Second Wind: go bogus and come straight back on your Recall Orb.
+- **0.10 cannot share a game with 0.9 or older.** An older copy is told so when it tries to join. The launcher and the browser version update by themselves.
 
 ## Play in a minute
 
@@ -48,11 +44,21 @@ Good to know before you start:
   <tr>
     <td width="50%" valign="top">
       <img src="images/leaderboard.jpg" alt="Mid-round: a blue saucer kart beside a glowing pillar. Its card in the corner says 5 Hacks and 0 Bogus, the news lists three karts it hacked with a Black Hole, a chip under the clock says Bounty on you, hacking you counts 2, 19 seconds, and the leaderboard on the right has it in first place.">
-      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates. A leaderboard in the corner shows who is ahead the whole way through. When the leader scores with three Hacks or more, a bounty goes on them for twenty seconds: wrecking them counts double.
+      <b>Three-minute rounds.</b> Everyone starts clean on the grid: scores at zero, every kart whole and empty-handed. Then it is a race for the crates. A leaderboard in the corner shows who is ahead the whole way through. When the leader scores with three Hacks or more, a bounty goes on them for twenty seconds: wrecking them counts double. Ticks round a kart tell you when your attack lands, and a red chevron shows where a hit on you came from.
     </td>
     <td width="50%" valign="top">
       <img src="images/railshot.jpg" alt="A Railshot wrecks a rival in a ball of orange fire, with the ringed planet behind.">
       <b>Twenty-one items, two slots.</b> Every kart holds one weapon and one tactical, each with its own button, and what you hold shows on your kart. Crates all look the same. A crate gives you the kind you are missing; with both slots full it patches up an eighth of your hull instead.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="images/hold-the-core.jpg" alt="A round of Hold the Core: a ball of gold light under a tall beam rides over a bot's kart, a gold diamond with the number 8 marks it, a chip under the clock says Core, Servo has it, hack them, and the leaderboard is headed Core.">
+      <b>Hold the Core.</b> The second way to play. One gold core lies in the arena; whoever drives over it carries it and scores a point every two seconds. Hack the carrier and the core drops where they were. A pointer on your screen always shows where it is, and the most core points win the round.
+    </td>
+    <td width="50%" valign="top">
+      <img src="images/match-settings.jpg" alt="The host's match settings: buttons for Battle and Hold the Core, for rounds of 1, 2, 3 or 5 minutes, for arena events on or off, and a tile for each of the twenty-one items, with Light Wake and Space Fleas switched off.">
+      <b>Your game, your rules.</b> The host presses O for the match settings: the mode, how long a round lasts, arena events on or off, and which items the crates give. An item nobody likes is one click from gone. The scoreboard tells everyone what is set.
     </td>
   </tr>
   <tr>
@@ -118,7 +124,7 @@ Good to know before you start:
   <tr>
     <td width="50%" valign="top">
       <img src="images/awards.jpg" alt="The scoreboard after a round, with three award cards beside it: Champion, Untouchable and Participation Trophy.">
-      <b>Levels, coins and awards.</b> Hacks, crates, finished rounds and wins earn experience and coins. Twelve awards mark what you did well. Nine more mark what you would rather forget, such as wrecking yourself with your own mine.
+      <b>Levels, coins and awards.</b> Hacks, crates, finished rounds and wins earn experience and coins. Fifteen awards mark what you did well, such as jumping clean over a wall of light. Nine more mark what you would rather forget, such as wrecking yourself with your own mine.
     </td>
     <td width="50%" valign="top">
       <img src="images/account.jpg" alt="The Account page: a guest whose progress is saved on this device, with the choices Show a code, Enter a code and Back up now.">
@@ -141,8 +147,8 @@ Good to know before you start:
       <b>The Rift.</b> A canyon across the middle of the deck, two bridges over it with a crate on each, and a way down into it from every side.
     </td>
     <td width="50%" valign="top">
-      <img src="images/scoreboard.jpg" alt="The scoreboard after a round, with columns for Hacks, Bogus and ping: a player on 6 Hacks ahead of five bots at three levels.">
-      <b>Bots at three levels.</b> Easy, Normal and Hard bots take crates, use every item, score and can win the round. The host adds and removes them at any time, also in the middle of a round. When the arena is full, a bot makes room for a friend who joins.
+      <img src="images/scoreboard.jpg" alt="The scoreboard after a round of Hold the Core, with columns for core points, Hacks, Bogus, each kart's best item and ping: a hard bot wins on 5 core points, and a line underneath names the items that made the most Hacks.">
+      <b>Bots at three levels.</b> Easy, Normal and Hard bots take crates, use every item, score and can win the round. The host adds and removes them at any time, also in the middle of a round. When the arena is full, a bot makes room for a friend who joins. The scoreboard also shows the item that made most of each kart's Hacks, and after a round the three items that made the most.
     </td>
   </tr>
   <tr>
@@ -228,6 +234,7 @@ For the host:
 |---|---|---|---|
 | **Start the round** | Enter | Start | In the MENU |
 | **Change the arena** (not during a round) | N | Click the left stick | In the MENU |
+| **Match settings** (not during a round) | O, then click | | Settings, in the MENU |
 | **Bots** (at any time) | B adds one, V removes one, G changes the level of the next one | D-pad up and down, click the right stick for the level | In the MENU |
 | **Copy the join link or code** | C | | In the MENU |
 
@@ -237,11 +244,11 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 ## Playing together
 
-- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, the launcher keeps the Windows version up to date, and a zip you unpacked yourself must be 0.9. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
+- **Browser, phone and Windows players can all be in the same game.** Everyone needs the same version: the browser always has the newest, the launcher keeps the Windows version up to date, and a zip you unpacked yourself must be 0.10. The title screen shows which you have, and a copy that is too old is told so when it tries to join.
 - **Nobody has to change any router settings.** One player hosts, the others join with the link or the code.
 - **A hit is judged by what you saw.** The host's game looks back to where your target was on your own screen when you fired, so you aim at what you see instead of ahead of it.
 - **The host gets no head start.** The host's own button presses, and the place the host's kart is judged at, are held back by the delay the other players have. The host does still see everyone a moment sooner, so hold **Tab** to see the pings and let the player with the best connection host.
-- **A round lasts three minutes.** Most Hacks wins; between equals, the one with fewer Bogus. A wreck of your own doing takes a Hack away. The next round starts by itself after the scores.
+- **A round lasts three minutes,** unless the host sets 1, 2 or 5. In a Battle the most Hacks win; between equals, the one with fewer Bogus. In Hold the Core the most core points win. A wreck of your own doing takes a Hack away. The next round starts by itself after the scores.
 - **Levels, coins and awards** are earned in rounds, not in warm-up. They buy looks and nothing else.
 - **Taking your progress to another device:** on the new device open the garage, go to **Account** and choose **Show a code**. On the device you already play on, go to **Account**, choose **Enter a code** and type it. A code works for two minutes. From then on both devices share one set of progress.
 - **On the same Wi-Fi** the Windows game can also host with **L** and be joined with **A** by typing the address the host sees. No internet needed.
@@ -260,17 +267,19 @@ On a shared screen, a controller joins by pressing **LB** and **RB** together an
 
 The launcher can put itself on your desktop and in the Start menu. It reads the game's versions from this page and sends nothing about you or your PC. Your name, kart and progress are kept apart from the game's files, so an update or a reinstall leaves them alone.
 
-**The plain way: [download the zip](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.9, about 63 MB)
+**The plain way: [download the zip](https://github.com/cyberdogpro/bogus-buggy-game/releases/latest/download/BogusBuggy-Windows.zip)** (0.10, about 63 MB)
 
 1. Right-click the downloaded zip and choose **Extract All**.
 2. Open the extracted folder and run **BogusBuggy.exe**.
 3. Windows may warn about an unknown app the first time. Click **More info**, then **Run anyway**.
 
-Either way it plays exactly like the browser version and can join the same games. With the zip, you fetch each new version yourself. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); none of them can share a game with 0.9.
+Either way it plays exactly like the browser version and can join the same games. With the zip, you fetch each new version yourself. Older versions are on the [Releases page](https://github.com/cyberdogpro/bogus-buggy-game/releases); none of them can share a game with 0.10.
 
 ## It is an early version
 
-- **What is new in 0.9 has been tested by scripts and bots only.** Nobody has played it by hand yet. Tell us what is too strong, too weak or just odd: the bigger Nova, the wider Tesla Coil, the faster Bounce Laser and the mine that is armed at once all arrived together.
+- **What is new in 0.10 has been tested by scripts and bots only.** Nobody has played Hold the Core or clicked through the match settings by hand yet. Tell us whether the mode is fun, whether two seconds a point is right, and what the settings are missing.
+- **The match settings cannot be opened from a controller yet.** The host needs a keyboard and mouse, or a touch screen, for them.
+- **0.9 changed a lot of items at once,** and nobody has said yet how they feel: the bigger Nova, the wider Tesla Coil, the faster Bounce Laser and the mine that is armed at once. With the match settings a host can now switch off whatever spoils the fun, and tell us which it was.
 - **Nobody has listened to the new music yet.** The tracks were chosen by their names, their tempo and how loud they are. If one does not fit, or drowns the rest, say which.
 - **The launcher has been tested by scripts,** which installed, updated, started and removed the game with it. Nobody has clicked through its window yet.
 - **The top-down camera turns with your kart since 0.9.** In 0.8 it kept still, with north at the top. If the still one suited you better, tell us.
